@@ -7,4 +7,4 @@ git tag -f v1
 git push --tags -f
 ```
 
-Note: If the latest commit is the VERSION file push, then force pushing a tag update will trigger the release action all over again.  So if we ever update the publish docker image workflow to use latest tag and skip the compose.override.yaml update then we'll need to re-think this.
+Note: If the latest commit is the VERSION file, then force pushing a tag update will trigger the release action all over again.  So if we ever update the publish docker image workflow to use latest tag and skip the compose.override.yaml update then we'll need to re-think this.
